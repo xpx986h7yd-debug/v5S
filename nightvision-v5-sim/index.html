@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Night Vision V5</title>
+  <link rel="icon" href="/assets/logo.svg">
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body class="bg">
+  <!-- Header -->
+  <header class="header">
+    <div class="container">
+      <a href="/" class="logo-wrap" aria-label="Night Vision - accueil">
+        <img src="/assets/logo.svg" alt="Night Vision" class="logo">
+      </a>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <section id="hero" class="hero" style="--hero-height:72vh;">
+    <div class="hero-media">
+      <img src="/assets/immersion-live.jpg" alt="Immersion live" class="hero-img">
+      <div class="hero-gradient"></div>
+      <div class="container hero-content">
+        <h1 class="title">Night Vision</h1>
+        <!-- Texte supprimé volontairement -->
+        <a href="#contact" class="btn">Nous contacter</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Immersion Live vignette (+25%) -->
+  <section class="section">
+    <div class="container">
+      <h2 class="h2">Immersion Live</h2>
+      <div class="cards">
+        <article class="card">
+          <div class="thumb scale-125">
+            <img src="/assets/immersion-live.jpg" alt="Immersion live" class="thumb-img">
+          </div>
+          <p class="muted mt-12">Découvrez l’expérience Immersion Live.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact" class="section">
+    <div class="container narrow">
+      <h2 class="h2">Fiche contact</h2>
+
+      <form id="contact-form" class="form" novalidate>
+        <div class="field">
+          <label for="fullName">Nom Prénom</label>
+          <input id="fullName" name="fullName" type="text" required placeholder="Nom Prénom">
+        </div>
+
+        <div class="field">
+          <label for="role">Fonction occupé</label>
+          <input id="role" name="role" type="text" placeholder="Ex : Responsable événementiel">
+        </div>
+
+        <div class="field">
+          <label for="capacity">Capacité (en personnes)</label>
+          <input id="capacity" name="capacity" type="number" inputmode="numeric" min="1" step="1" required placeholder="Ex : 250">
+        </div>
+
+        <div class="field">
+          <label for="phone">Téléphone <span class="req">*</span></label>
+          <input id="phone" name="phone" type="tel" required pattern="^[0-9+().\-\s]{6,}$" placeholder="+33 6 12 34 56 78">
+          <small class="help">Obligatoire. Formats acceptés : chiffres, +, (), -, espace.</small>
+        </div>
+
+        <div class="field">
+          <label for="email">Email</label>
+          <input id="email" name="email" type="email" placeholder="vous@domaine.com">
+        </div>
+
+        <button type="submit" class="btn">Envoyer</button>
+        <p class="muted tiny">En cliquant “Envoyer”, un email sera simulé à : gaetan@nightvisionclub.com, contact@nightvisionclub.com, marco@nightvisionclub.com</p>
+      </form>
+
+      <div id="status" class="status" aria-live="polite"></div>
+    </div>
+  </section>
+
+  <script src="/main.js" defer></script>
+</body>
+</html>
